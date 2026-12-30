@@ -1,6 +1,6 @@
 # Hi, I'm mxlMara
 
-AI 重度使用者。
+AI Builder
 
 ## Vibe Coding
 
